@@ -25,7 +25,7 @@ tar xzvf php-ovh-2.0.0-with-dependencies.tar.gz
 
 ## Create a new token
 
-You can create a new token using this url: [https://auth.eu.ovhcloud.com/api/createToken/?GET=/domain/zone/*&POST=/domain/zone/*&DELETE=/domain/zone/*](https://auth.eu.ovhcloud.com/api/createToken/?GET=/domain/zone/*&POST=/domain/zone/*&DELETE=/domain/zone/*).
+You can create a new token using this url: [https://auth.eu.ovhcloud.com/api/createToken?GET=/domain/zone/*&POST=/domain/zone/*&DELETE=/domain/zone/*](https://auth.eu.ovhcloud.com/api/createToken?GET=/domain/zone/*&POST=/domain/zone/*&DELETE=/domain/zone/*).
 Keep application key, application secret and consumer key to complete the script.
 
 Be warned, this token is only valid for this script on **/domain/zone/\*** APIs.

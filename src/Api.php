@@ -71,7 +71,7 @@ class Api
     private static $OAUTH2_TOKEN_URLS = [
         "ovh-eu" => "https://auth.eu.ovhcloud.com/oauth2/token",
         "ovh-ca" => "https://auth.ca.ovhcloud.com/oauth2/token",
-        "ovh-us" => "https://us.ovhcloud.com/auth/oauth2/token",
+        "ovh-us" => "https://auth.us.ovhcloud.com/oauth2/token",
     ];
 
     /**
@@ -128,7 +128,7 @@ class Api
      *
      * @param string $application_key    key of your application.
      *                                   For OVH APIs, you can create a application's credentials on
-     *                                   https://auth.eu.ovhcloud.com/api/createApp/
+     *                                   https://auth.eu.ovhcloud.com/api/createApp
      * @param string $application_secret secret of your application.
      * @param string $api_endpoint       name of api selected
      * @param string $consumer_key       If you have already a consumer key, this parameter prevent to do a
